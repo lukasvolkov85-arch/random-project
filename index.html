@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muted Study Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Schoolwork from simple text updates</p>
+        <h1>Muted Study Tracker</h1>
+        <p class="subtitle">
+          Send a short text every other day with your class, assignment, and deadline.
+          See everything instantly in list and calendar views.
+        </p>
+      </header>
+
+      <section class="card sms-spec">
+        <h2>Text message format</h2>
+        <p>Use this format when texting your update:</p>
+        <code>CLASS | Assignment title | YYYY-MM-DD | status</code>
+        <p class="help">Example: <span>MATH | Quiz review sheet | 2026-02-24 | in-progress</span></p>
+      </section>
+
+      <section class="controls card">
+        <div>
+          <h2>Assignments</h2>
+          <p>Minimal colors, zero clutter, and clear deadlines.</p>
+        </div>
+        <button id="toggleView" aria-live="polite">Switch to Calendar View</button>
+      </section>
+
+      <section id="listView" class="card">
+        <ul id="assignmentList" class="assignment-list"></ul>
+      </section>
+
+      <section id="calendarView" class="card hidden" aria-hidden="true">
+        <div class="calendar-header">
+          <h3 id="calendarMonth"></h3>
+          <p>Deadlines mapped by date</p>
+        </div>
+        <div id="calendarGrid" class="calendar-grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
