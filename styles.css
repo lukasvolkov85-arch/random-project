@@ -1,0 +1,153 @@
+:root {
+  --bg: #f3f1ec;
+  --card: #fcfbf8;
+  --ink: #2f3437;
+  --muted: #697273;
+  --accent: #aab6b2;
+  --accent-dark: #84938e;
+  --border: #e3e0d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.app-shell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.hero h1 {
+  margin: 0.2rem 0;
+  font-weight: 650;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.subtitle {
+  max-width: 60ch;
+  color: var(--muted);
+  margin: 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 12px 20px -20px rgba(30, 38, 40, 0.5);
+}
+
+.sms-spec code {
+  display: inline-block;
+  margin: 0.35rem 0;
+  background: #eef1ee;
+  border-radius: 8px;
+  padding: 0.4rem 0.5rem;
+}
+
+.help,
+.controls p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.65rem 0.95rem;
+  background: var(--accent);
+  color: #1f2426;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+.assignment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.assignment-list li {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem;
+  background: #f8f7f3;
+}
+
+.assignment-meta {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.calendar-header h3 {
+  margin-bottom: 0.1rem;
+}
+
+.calendar-header p {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.day {
+  min-height: 80px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.4rem;
+  font-size: 0.85rem;
+  background: #faf9f6;
+}
+
+.day b {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.deadline-pill {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  padding: 0.18rem 0.35rem;
+  border-radius: 999px;
+  background: #d7dfdb;
+  font-size: 0.76rem;
+}
+
+.hidden {
+  display: none;
+}
